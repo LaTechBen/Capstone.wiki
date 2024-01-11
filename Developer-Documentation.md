@@ -2,8 +2,8 @@
 
 ### Login page:
 * signUserIn: Handles request to Firebase to authenticate user sign-in information. 
-* goToForgotPassword: Navigates to the forgot password page. 
-* signUserUp: Navigates to the CreateAccount page. 
+* goToForgotPassword: Navigates user to the forgot password page. 
+* signUserUp: Navigates user to the CreateAccount page. 
 * signUserInWithGoolge: Handles request to Firebase/GoogleOauth sign-in. 
 
 ### Forgot Password: 
