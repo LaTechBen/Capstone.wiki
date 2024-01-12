@@ -16,6 +16,11 @@
 ### Homepage:
 * Users can view their friends' stories and scroll horizontally.
 * Users can view their friends' posts and scroll through their feed vertically.
+
+### Settings Page:
+* Users can choose between two buttons to direct them to either the Account Information Page or the Personal Information Page.
+* The Account Information Page is a space for the user to change their Email, Phone Number, Username, or Password.
+* The Personal Information Page is a space for the user to change their Display Name, and Profile Picture.
 ## To be implemented
 * Users can add a post using the "add" button.
 * Users can like, comment and share a post.
