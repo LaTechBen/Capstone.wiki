@@ -12,10 +12,15 @@
 ### Create Account:
 * click: Pushes the HomePage onto the Navigator stack and (will) submit filled in information to Firebase to log the new user.
 
-
 ### Settings Page: 
-* Account Information Page (accountinfo_page.dart)
-* Personal Information Page (personalinfo_page.dart)
+* SettingsPage() function holds the page elements
+* SettingsBody() function holds the page's buttons
+* SettingsButton() function holds the button's logic
+#### Account Information Page (accountinfo_page.dart)
+* AccountInfoPage() holds all of the UI elements
+#### Personal Information Page (personalinfo_page.dart)
+* PersonalInfoPage() holds all of the UI elements
+* PersonalInfoList() holds the list of text boxes
 
 ### Homepage:
 * HomePage: the main class that contains containers for the users, stories, posts, and the navigation bar.
