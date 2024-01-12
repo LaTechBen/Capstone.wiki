@@ -11,3 +11,8 @@
 
 ### Create Account:
 * click: Pushes the HomePage onto the Navigator stack and (will) submit filled in information to Firebase to log the new user.
+
+
+### Settings Page: 
+* Account Information Page (accountinfo_page.dart)
+* Personal Information Page (personalinfo_page.dart)
