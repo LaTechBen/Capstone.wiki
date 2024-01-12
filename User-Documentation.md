@@ -9,3 +9,6 @@
 ### Forgot Password: 
 * Users can provide their account email address to receive a link to their email that can reset their password.
  
+### Create Account:
+* Users can create their own account by filling in the appropriate information and selecting "Create Account". 
+* The user will be logged in for the first time.
