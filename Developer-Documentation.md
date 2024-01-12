@@ -16,3 +16,6 @@
 ### Settings Page: 
 * Account Information Page (accountinfo_page.dart)
 * Personal Information Page (personalinfo_page.dart)
+
+### Homepage:
+* HomePage: the main class that contains containers for the users, stories, posts, and the navigation bar.
