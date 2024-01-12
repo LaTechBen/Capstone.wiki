@@ -12,3 +12,14 @@
 ### Create Account:
 * Users can create their own account by filling in the appropriate information and selecting "Create Account". 
 * The user will be logged in for the first time.
+
+### Homepage:
+* Users can view their friends' stories and scroll horizontally.
+* Users can view their friends' posts and scroll through their feed vertically.
+## To be implemented
+* Users can add a post using the "add" button.
+* Users can like, comment and share a post.
+* Users can visit other user's profile page.
+* Users can view their friends list.
+* Users can press the "settings" button to navigate to their settings page.
+* Users can press the "profile" icon to navigate to their profile page.
