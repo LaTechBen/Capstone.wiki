@@ -14,5 +14,5 @@
 
 
 ### Settings Page: 
-* Account Information Page (accountinfo_page.dart)
-* Personal Information Page (personalinfo_page.dart)
+    ### Account Information Page (accountinfo_page.dart)
+    ### Personal Information Page (personalinfo_page.dart)
