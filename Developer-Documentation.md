@@ -9,4 +9,5 @@
 ### Forgot Password: 
 * submitForgotPassword: Handles request to Firebase to send the user an email to reset the password.
 
-
+### Create Account:
+* click: Pushes the HomePage onto the Navigator stack and (will) submit filled in information to Firebase to log the new user.
