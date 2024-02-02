@@ -18,6 +18,8 @@
 * SettingsButton() function holds the button's logic
 #### Account Information Page (accountinfo_page.dart)
 * AccountInfoPage() holds all of the UI elements
+##### Account Information Page (Database)
+* Database has been configured with username, phone, email, and password elements
 #### Personal Information Page (personalinfo_page.dart)
 * PersonalInfoPage() holds all of the UI elements
 * PersonalInfoList() holds the list of text boxes
