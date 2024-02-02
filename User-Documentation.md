@@ -16,6 +16,9 @@
 ### Homepage:
 * Users can view their friends' stories and scroll horizontally.
 * Users can view their friends' posts and scroll through their feed vertically.
+* Users can like their friends' posts.
+* Users can comment on their friends' posts.
+* Users can navigate to the settings page, search page and the user profile page through the navigation bar.
 
 ### Settings Page:
 * Users can choose between two buttons to direct them to either the Account Information Page or the Personal Information Page.
