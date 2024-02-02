@@ -26,6 +26,12 @@
 
 ### Homepage:
 * HomePage: the main class that contains containers for the users, stories, posts, and the navigation bar.
+* MyHomePage: this class picks which class to run between the homepage, settings page and user profile. The navigation bar can be used to switch between the pages.
+* profileImages: A list that stores user profile images. 
+* posts: A list that stores user posts.
+* likeCounts: A map that maps each post to the number of likes.
+* commentsMap: A map that maps each post to the comments on it.
+
 
 ### Firebase Auth Service:
 * This class stores the firebase API calls that are used in the app.
