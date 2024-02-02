@@ -24,10 +24,3 @@
 * Users can choose between two buttons to direct them to either the Account Information Page or the Personal Information Page.
 * The Account Information Page is a space for the user to change their Email, Phone Number, Username, or Password.
 * The Personal Information Page is a space for the user to change their Display Name, and Profile Picture.
-## To be implemented
-* Users can add a post using the "add" button.
-* Users can like, comment and share a post.
-* Users can visit other user's profile page.
-* Users can view their friends list.
-* Users can press the "settings" button to navigate to their settings page.
-* Users can press the "profile" icon to navigate to their profile page.
