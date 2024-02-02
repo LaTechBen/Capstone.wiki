@@ -35,3 +35,6 @@
 
 ### Firebase Auth Service:
 * This class stores the firebase API calls that are used in the app.
+
+### FireStore Database:
+[How FireStore works](https://github.com/LaTechBen/Capstone/wiki/Firebase#firestore-database)
