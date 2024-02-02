@@ -24,3 +24,6 @@
 
 ### Homepage:
 * HomePage: the main class that contains containers for the users, stories, posts, and the navigation bar.
+
+### Firebase Auth Service
+* This class houses the firebase API calls that are used in the app.
