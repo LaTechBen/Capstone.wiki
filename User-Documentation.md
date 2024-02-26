@@ -3,7 +3,6 @@
 ### Login page: 
 * Users can input their email and password to sign in to their account. 
 * Users can navigate to the forgot password page if they forgot their password. 
-* Users can sign in using their Google account. 
 * Users can navigate to the Create Account page. 
 
 ### Forgot Password: 
@@ -11,7 +10,7 @@
  
 ### Create Account:
 * Users can create their own account by filling in the appropriate information and selecting "Create Account". 
-* The user will be logged in for the first time.
+* The user will receive a verification email that they need to confirm before signing in.
 
 ### Homepage:
 * Users can view their friends' stories and scroll horizontally.
@@ -28,3 +27,7 @@
 ### Create Outfit Page:
 * Users can create a collage of their outfits.
 * Users can select images from their gallery to create a collage.
+
+### Profile Page:
+* Users can see their total likes, followers, and posts.
+* Users can also edit their profile.
