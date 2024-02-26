@@ -18,6 +18,8 @@
 * SettingsButton() function holds the button's logic
 #### Account Information Page (accountinfo_page.dart)
 * AccountInfoPage() holds all of the UI elements
+* UI elements for Take Picture and Upload from Gallery
+** Asks permissions to use Camera and Storage
 ##### Account Information Page (Database)
 * Database has been configured with username, phone, email, and password elements
 #### Personal Information Page (personalinfo_page.dart)
