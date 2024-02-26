@@ -11,6 +11,7 @@
 
 ### Create Account:
 * click: Pushes the HomePage onto the Navigator stack and (will) submit filled in information to Firebase to log the new user.
+* FirebaseFirestore.instance.collection('users').doc(uid).set : Sends a request to Firebase to create a dataset attached to a unique user ID.
 
 ### Settings Page: 
 * SettingsPage() function holds the page elements
@@ -34,6 +35,8 @@
 * likeCounts: A map that maps each post to the number of likes.
 * commentsMap: A map that maps each post to the comments on it.
 
+### CreateOutfitPage: 
+* CreateOutfitBody: Contains the Add Image to Gallery Button
 
 ### Firebase Auth Service:
 * signUpWithEmailAndPassword: Creates firebase account with provided email and password.
