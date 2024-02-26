@@ -34,7 +34,12 @@
 
 
 ### Firebase Auth Service:
-* This class stores the firebase API calls that are used in the app.
+* signUpWithEmailAndPassword: Creates firebase account with provided email and password.
+* signInWithEmailAndPassword: Signs in user with provided email and password.
+
+### Firebase Write Service:
+* uploadImage:
+* storeImage: 
 
 ### FireStore Database:
 * [How FireStore works](https://github.com/LaTechBen/Capstone/wiki/Firebase#firestore-database)
