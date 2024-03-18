@@ -47,4 +47,5 @@
 * storeImage: 
 
 ### FireStore Database:
+* All data is stored in a collection called "users". Each user collection will hold all relevant information about that user. Other collections will branch off from inside the "users" collection like "posts" and "outfits". When wanting to create a new collection, always have it placed inside the "users" collection. Refrain from adding individual properties using firebase's UI, instead create the post and put requests inside of the app when adding data so every collection will look the same. If you are making additions to the "users" collection, make sure the field is generated on account creation and notify everyone so they can delete their account and create a new one.
 * [How FireStore works](https://github.com/LaTechBen/Capstone/wiki/Firebase#firestore-database)
