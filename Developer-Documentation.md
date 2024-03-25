@@ -34,6 +34,7 @@
 * posts: A list that stores user posts.
 * likeCounts: A map that maps each post to the number of likes.
 * commentsMap: A map that maps each post to the comments on it.
+* getImageUrl: Fetches the reference of the image folder from the firebase storage and returns its url as a string.
 
 ### CreateOutfitPage: 
 * getData: retrieves the currently logged in user's uid, display name, etc.
