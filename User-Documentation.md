@@ -28,6 +28,9 @@
 * Users can create a collage of their outfits.
 * Users can select images from their gallery to create a collage.
 
+### Search Page:
+* Users are able to search and find relevant posts and users
+
 ### Profile Page:
 * Users can see their total likes, followers, and posts.
 * Users can also edit their profile.
