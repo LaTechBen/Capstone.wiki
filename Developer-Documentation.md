@@ -42,6 +42,12 @@
 * convertXFileToFile: converts the list of XFile (s) to a list of File (s).
 * storeImages: takes the list of File (s) to be stored under the user's private or public posts.
 
+### Search Page
+* final snapshot = await _firebase.collection('posts').get(); Retrieve 'posts' from DB
+* final snapshot = await _firebase.collection('users').get(); Retrieve 'users' from DB
+* Algorithm to Sort Post According to the most 'Trending'
+* Search Terms are compared and weighted to provided accurate suggestions
+
 ### Firebase Auth Service:
 * signUpWithEmailAndPassword: Creates firebase account with provided email and password.
 * signInWithEmailAndPassword: Signs in user with provided email and password.
