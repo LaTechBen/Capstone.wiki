@@ -21,8 +21,8 @@
 
 ### Settings Page:
 * Users can choose between two buttons to direct them to either the Account Information Page or the Personal Information Page.
-* The Account Information Page is a space for the user to change their Email, Phone Number, Username, or Password.
-* The Personal Information Page is a space for the user to change their Display Name, and Profile Picture.
+* The Personal Information Page is a space for the user to change / view their Email, Phone Number, Username.
+* The Account Information Page is a space for the user to change their Profile Picture.
 
 ### Create Outfit Page:
 * Users can create a collage of their outfits.
