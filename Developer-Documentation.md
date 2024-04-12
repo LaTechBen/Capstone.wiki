@@ -26,6 +26,8 @@
 #### Personal Information Page (personalinfo_page.dart)
 * PersonalInfoPage() holds all of the UI elements
 * PersonalInfoList() holds the list of text boxes
+* _fetchUserData() fetch user data from firestore
+* _updateUserData() update user data in firestore
 
 ### Homepage:
 * HomePage: the main class that contains containers for the users, stories, posts, and the navigation bar.
