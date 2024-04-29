@@ -18,11 +18,14 @@
 * Users can like their friends' posts.
 * Users can comment on their friends' posts.
 * Users can navigate to the settings page, search page and the user profile page through the navigation bar.
+* Users can delete a post from their homepage.
+* Users can delete their comments from a post.
 
 ### Settings Page:
 * Users can choose between two buttons to direct them to either the Account Information Page or the Personal Information Page.
 * The Personal Information Page is a space for the user to change / view their Email, Phone Number, Username.
 * The Account Information Page is a space for the user to change their Profile Picture.
+* The logout button logs the user out of their account.
 
 ### Create Outfit Page:
 * Users can create a collage of their outfits.
