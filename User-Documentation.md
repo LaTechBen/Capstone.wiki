@@ -37,3 +37,9 @@
 ### Profile Page:
 * Users can see their total likes, followers, and posts.
 * Users can also edit their profile.
+
+### Followers Page:
+* Users can see a list of their or other user's followers.
+
+### Private Outfits Page:
+* Users can see their private outfits and gets the option to delete them or make them public.
