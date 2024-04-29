@@ -58,6 +58,9 @@
 ### Private Outfits Page
 * Displays all of the private outfits a user creates. these outfits can be deleted or moved to public.
 
+### Grid Image Page
+* Displays all of the images from a post in a grid on the page.
+
 ### Firebase Auth Service:
 * signUpWithEmailAndPassword: Creates firebase account with provided email and password.
 * signInWithEmailAndPassword: Signs in user with provided email and password.
