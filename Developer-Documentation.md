@@ -1,5 +1,9 @@
 ## DOCUMENTATION
 
+### Upon App start:
+* initState: A listener is activated which will track changes in log-in status.
+* loggedin: login status changed by listener. Used for determining home page routing to keep a logged-in user from having to log-in everytime.
+
 ### Login page:
 * signUserIn: Handles request to Firebase to authenticate user sign-in information. 
 * goToForgotPassword: Navigates user to the forgot password page. 
